@@ -4,6 +4,8 @@ Student at CentraleSupélec. My interests are Bayesian statistics, models for
 longitudinal and time-to-event data, and the numerical methods that make them
 computable. ORCID [0009-0008-7324-2947](https://orcid.org/0009-0008-7324-2947).
 
+Claude Code helped me reorganize into nice folders this intially very messy repository!!
+
 ## Main work: `rstanjmwiv`
 
 **[marcopalma3/rstanjmwiv](https://github.com/marcopalma3/rstanjmwiv)**, with
